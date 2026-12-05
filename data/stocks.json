@@ -1,551 +1,551 @@
 {
-  "updated": "2026-12-04T11:23:01.673076Z",
+  "updated": "2026-12-05T04:00:18.176624Z",
   "data": {
     "US": {
       "AAPL": {
         "name": "Apple Inc.",
         "sector": "Technology",
-        "marketCap": 5040487530496,
+        "marketCap": 5026245771264,
         "currency": "USD",
         "changes": {
-          "1d": -1.17,
-          "1w": -3.26,
-          "1mo": -0.69,
-          "3mo": 8.48,
-          "ytd": 28.43,
-          "1y": 24.0
+          "1d": -0.28,
+          "1w": -2.3,
+          "1mo": 0.57,
+          "3mo": 9.46,
+          "ytd": 28.07,
+          "1y": 24.5
         }
       },
       "MSFT": {
         "name": "Microsoft Corporation",
         "sector": "Technology",
-        "marketCap": 3468849577984,
+        "marketCap": 3341787594752,
         "currency": "USD",
         "changes": {
-          "1d": -1.98,
-          "1w": -5.22,
-          "1mo": -15.79,
-          "3mo": -6.34,
-          "ytd": -0.41,
-          "1y": -2.05
+          "1d": -3.66,
+          "1w": -7.64,
+          "1mo": -15.87,
+          "3mo": -8.72,
+          "ytd": -4.06,
+          "1y": -6.09
         }
       },
       "NVDA": {
         "name": "NVIDIA Corporation",
         "sector": "Technology",
-        "marketCap": 3635813810176,
+        "marketCap": 3351845011456,
         "currency": "USD",
         "changes": {
-          "1d": -0.76,
-          "1w": 0.21,
-          "1mo": -24.64,
-          "3mo": -34.46,
-          "ytd": -19.96,
-          "1y": -17.57
+          "1d": -7.81,
+          "1w": -8.86,
+          "1mo": -23.44,
+          "3mo": -38.34,
+          "ytd": -26.21,
+          "1y": NaN
         }
       },
       "AMZN": {
         "name": "Amazon.com, Inc.",
         "sector": "Cons. Cyclical",
-        "marketCap": 2798223884288,
+        "marketCap": 2752159940608,
         "currency": "USD",
         "changes": {
-          "1d": -1.41,
-          "1w": 1.83,
-          "1mo": -2.73,
-          "3mo": 0.1,
-          "ytd": 14.25,
-          "1y": 12.95
+          "1d": -1.65,
+          "1w": -1.63,
+          "1mo": -2.19,
+          "3mo": -0.95,
+          "ytd": 12.37,
+          "1y": 10.89
         }
       },
       "META": {
         "name": "Meta Platforms, Inc.",
         "sector": "Comm. Services",
-        "marketCap": 1604066869248,
+        "marketCap": 1599440158720,
         "currency": "USD",
         "changes": {
-          "1d": -2.91,
-          "1w": -0.23,
-          "1mo": -0.4,
-          "3mo": 1.82,
-          "ytd": -3.27,
-          "1y": -4.82
+          "1d": -0.29,
+          "1w": -1.23,
+          "1mo": 3.41,
+          "3mo": 2.07,
+          "ytd": -3.55,
+          "1y": -6.77
         }
       },
       "GOOGL": {
         "name": "Alphabet Inc.",
         "sector": "Comm. Services",
-        "marketCap": 3586282487808,
+        "marketCap": 3508584841216,
         "currency": "USD",
         "changes": {
-          "1d": 0.03,
-          "1w": 6.09,
-          "1mo": 0.96,
-          "3mo": -13.81,
-          "ytd": -7.26,
-          "1y": -7.92
+          "1d": -2.17,
+          "1w": -3.31,
+          "1mo": 1.0,
+          "3mo": NaN,
+          "ytd": -9.27,
+          "1y": -10.94
         }
       },
       "GOOG": {
         "name": "Alphabet Inc.",
         "sector": "Comm. Services",
-        "marketCap": 3537475207168,
+        "marketCap": 3463834501120,
         "currency": "USD",
         "changes": {
-          "1d": -0.26,
-          "1w": 5.62,
-          "1mo": 0.15,
-          "3mo": -14.19,
-          "ytd": -8.57,
-          "1y": -9.39
+          "1d": -2.08,
+          "1w": -3.44,
+          "1mo": 0.0,
+          "3mo": NaN,
+          "ytd": -10.47,
+          "1y": -12.3
         }
       },
       "BRK-B": {
         "name": "Berkshire Hathaway Inc. New",
         "sector": "Financials",
-        "marketCap": 1220451368960,
+        "marketCap": 1236364034048,
         "currency": "USD",
         "changes": {
-          "1d": -0.26,
-          "1w": -1.09,
-          "1mo": -0.8,
-          "3mo": 13.52,
-          "ytd": 15.62,
-          "1y": 14.15
+          "1d": 1.3,
+          "1w": 1.36,
+          "1mo": 1.68,
+          "3mo": 15.05,
+          "ytd": 17.13,
+          "1y": 15.39
         }
       },
       "LLY": {
         "name": "Eli Lilly and Company",
         "sector": "Healthcare",
-        "marketCap": 1238981804032,
+        "marketCap": 1268483227648,
         "currency": "USD",
         "changes": {
-          "1d": -1.39,
-          "1w": -0.1,
-          "1mo": -1.79,
-          "3mo": 21.17,
-          "ytd": 29.53,
-          "1y": 37.94
+          "1d": 2.38,
+          "1w": 2.13,
+          "1mo": 4.47,
+          "3mo": 26.86,
+          "ytd": 32.61,
+          "1y": 41.81
         }
       },
       "AVGO": {
         "name": "Broadcom Inc.",
         "sector": "Technology",
-        "marketCap": 1642510548992,
+        "marketCap": 1514099965952,
         "currency": "USD",
         "changes": {
-          "1d": 1.09,
-          "1w": 10.16,
-          "1mo": 5.71,
-          "3mo": -3.69,
-          "ytd": -0.47,
-          "1y": -9.03
+          "1d": -7.82,
+          "1w": -2.2,
+          "1mo": 8.8,
+          "3mo": -13.78,
+          "ytd": -8.25,
+          "1y": -18.12
         }
       },
       "JPM": {
         "name": "JP Morgan Chase & Co.",
         "sector": "Financials",
-        "marketCap": 852211662848,
+        "marketCap": 844085526528,
         "currency": "USD",
         "changes": {
-          "1d": -1.29,
-          "1w": -0.63,
-          "1mo": -8.86,
-          "3mo": -10.07,
-          "ytd": 0.49,
-          "1y": 3.48
+          "1d": -0.95,
+          "1w": -1.38,
+          "1mo": -5.78,
+          "3mo": -9.64,
+          "ytd": -0.46,
+          "1y": 2.84
         }
       },
       "TSLA": {
         "name": "Tesla, Inc.",
         "sector": "Cons. Cyclical",
-        "marketCap": 1678973468672,
+        "marketCap": 1623200104448,
         "currency": "USD",
         "changes": {
-          "1d": 0.04,
-          "1w": 6.19,
-          "1mo": 10.27,
-          "3mo": 19.96,
-          "ytd": -3.04,
-          "1y": -6.55
+          "1d": -3.32,
+          "1w": -0.74,
+          "1mo": 19.48,
+          "3mo": 11.54,
+          "ytd": -6.26,
+          "1y": -9.75
         }
       },
       "UNH": {
         "name": "UnitedHealth Group Incorporated",
         "sector": "Healthcare",
-        "marketCap": 325229314048,
+        "marketCap": 324503535616,
         "currency": "USD",
         "changes": {
-          "1d": 1.04,
-          "1w": 3.29,
-          "1mo": -11.34,
-          "3mo": -8.04,
-          "ytd": 10.03,
-          "1y": 11.74
+          "1d": -0.22,
+          "1w": 1.98,
+          "1mo": -8.48,
+          "3mo": -9.09,
+          "ytd": 9.79,
+          "1y": 12.36
         }
       },
       "V": {
         "name": "Visa Inc.",
         "sector": "Financials",
-        "marketCap": 802909716480,
+        "marketCap": 804103847936,
         "currency": "USD",
         "changes": {
-          "1d": -0.64,
-          "1w": 0.18,
-          "1mo": -1.25,
-          "3mo": 14.95,
-          "ytd": 25.18,
-          "1y": 32.59
+          "1d": 0.15,
+          "1w": 0.52,
+          "1mo": 2.17,
+          "3mo": 17.12,
+          "ytd": 25.36,
+          "1y": 31.13
         }
       },
       "XOM": {
         "name": "ExxonMobil Holdings Corporation",
         "sector": "Energy",
-        "marketCap": 658264096768,
+        "marketCap": 662057844736,
         "currency": "USD",
         "changes": {
-          "1d": -1.04,
-          "1w": 0.74,
-          "1mo": -4.07,
-          "3mo": 1.83,
-          "ytd": 35.06,
-          "1y": 41.41
+          "1d": 0.58,
+          "1w": 0.5,
+          "1mo": -1.2,
+          "3mo": 1.66,
+          "ytd": 35.83,
+          "1y": 42.96
         }
       },
       "MA": {
         "name": "Mastercard Incorporated",
         "sector": "Financials",
-        "marketCap": 580926373888,
+        "marketCap": 581997953024,
         "currency": "USD",
         "changes": {
-          "1d": -0.8,
-          "1w": -0.02,
-          "1mo": -0.87,
-          "3mo": 15.3,
-          "ytd": 19.18,
-          "1y": 23.75
+          "1d": 0.18,
+          "1w": 0.65,
+          "1mo": 1.85,
+          "3mo": 17.2,
+          "ytd": 19.4,
+          "1y": 23.25
         }
       },
       "COST": {
         "name": "Costco Wholesale Corporation",
         "sector": "Cons. Defensive",
-        "marketCap": 485341855744,
+        "marketCap": 489675653120,
         "currency": "USD",
         "changes": {
-          "1d": 0.46,
-          "1w": -0.23,
-          "1mo": 7.6,
-          "3mo": 23.15,
-          "ytd": 32.55,
-          "1y": 26.43
+          "1d": 0.89,
+          "1w": 2.34,
+          "1mo": 6.62,
+          "3mo": 25.0,
+          "ytd": 33.74,
+          "1y": 27.73
         }
       },
       "JNJ": {
         "name": "Johnson & Johnson",
         "sector": "Healthcare",
-        "marketCap": 636444737536,
+        "marketCap": 645857280000,
         "currency": "USD",
         "changes": {
-          "1d": -1.18,
-          "1w": -4.04,
-          "1mo": -3.84,
-          "3mo": -3.46,
-          "ytd": 30.2,
-          "1y": 33.33
+          "1d": 1.48,
+          "1w": -0.99,
+          "1mo": -0.99,
+          "3mo": 0.19,
+          "ytd": 32.13,
+          "1y": 35.67
         }
       },
       "PG": {
         "name": "Procter & Gamble Company (The)",
         "sector": "Cons. Defensive",
-        "marketCap": 405959671808,
+        "marketCap": 407651680256,
         "currency": "USD",
         "changes": {
-          "1d": 0.48,
-          "1w": 1.32,
-          "1mo": 4.68,
-          "3mo": 20.4,
-          "ytd": 27.11,
-          "1y": 23.99
+          "1d": 0.42,
+          "1w": 1.69,
+          "1mo": 5.25,
+          "3mo": 21.61,
+          "ytd": 27.64,
+          "1y": 26.17
         }
       },
       "HD": {
         "name": "Home Depot, Inc. (The)",
         "sector": "Cons. Cyclical",
-        "marketCap": 354107817984,
+        "marketCap": 356023697408,
         "currency": "USD",
         "changes": {
-          "1d": 0.25,
-          "1w": -1.37,
-          "1mo": 0.5,
-          "3mo": NaN,
-          "ytd": 5.53,
-          "1y": 3.93
+          "1d": 0.54,
+          "1w": 1.08,
+          "1mo": 2.63,
+          "3mo": 14.48,
+          "ytd": 6.11,
+          "1y": NaN
         }
       },
       "NFLX": {
         "name": "Netflix, Inc.",
         "sector": "Comm. Services",
-        "marketCap": 245476163584,
+        "marketCap": 238084784128,
         "currency": "USD",
         "changes": {
-          "1d": -0.7,
-          "1w": -1.89,
-          "1mo": -9.96,
-          "3mo": -23.6,
-          "ytd": -34.3,
-          "1y": -42.08
+          "1d": -3.01,
+          "1w": -5.85,
+          "1mo": -11.56,
+          "3mo": -24.48,
+          "ytd": -36.28,
+          "1y": -42.16
         }
       },
       "BAC": {
         "name": "Bank of America Corporation",
         "sector": "Financials",
-        "marketCap": 327690944512,
+        "marketCap": 322929786880,
         "currency": "USD",
         "changes": {
-          "1d": -2.08,
-          "1w": -3.22,
-          "1mo": -8.02,
-          "3mo": -24.23,
-          "ytd": -13.76,
-          "1y": -10.45
+          "1d": -0.78,
+          "1w": -3.13,
+          "1mo": -5.31,
+          "3mo": NaN,
+          "ytd": -14.44,
+          "1y": -11.26
         }
       },
       "ABBV": {
         "name": "AbbVie Inc.",
         "sector": "Healthcare",
-        "marketCap": 504831213568,
+        "marketCap": 511813255168,
         "currency": "USD",
         "changes": {
-          "1d": -0.21,
-          "1w": -2.15,
-          "1mo": -3.13,
-          "3mo": 12.05,
-          "ytd": 28.28,
-          "1y": 28.61
+          "1d": 1.38,
+          "1w": -0.53,
+          "1mo": 0.45,
+          "3mo": 17.1,
+          "ytd": 30.05,
+          "1y": 31.91
         }
       },
       "KO": {
         "name": "Coca-Cola Company (The)",
         "sector": "Cons. Defensive",
-        "marketCap": 408035426304,
+        "marketCap": 411778088960,
         "currency": "USD",
         "changes": {
-          "1d": 0.29,
-          "1w": -2.08,
-          "1mo": -0.44,
-          "3mo": 8.94,
-          "ytd": 40.67,
-          "1y": 38.01
+          "1d": 0.92,
+          "1w": 0.32,
+          "1mo": 0.54,
+          "3mo": 9.58,
+          "ytd": 41.96,
+          "1y": 40.17
         }
       },
       "CRM": {
         "name": "Salesforce, Inc.",
         "sector": "Technology",
-        "marketCap": 150510239744,
+        "marketCap": 143463071744,
         "currency": "USD",
         "changes": {
-          "1d": -4.93,
-          "1w": -7.73,
-          "1mo": -19.48,
-          "3mo": -29.33,
-          "ytd": -27.4,
-          "1y": -25.47
+          "1d": -1.45,
+          "1w": -6.89,
+          "1mo": -18.96,
+          "3mo": -27.53,
+          "ytd": -28.45,
+          "1y": -30.25
         }
       },
       "AMD": {
         "name": "Advanced Micro Devices, Inc.",
         "sector": "Technology",
-        "marketCap": 811693834240,
+        "marketCap": 746666328064,
         "currency": "USD",
         "changes": {
-          "1d": 7.14,
-          "1w": 15.52,
-          "1mo": 0.34,
-          "3mo": 2.69,
-          "ytd": 119.46,
-          "1y": 127.07
+          "1d": -8.01,
+          "1w": 5.46,
+          "1mo": 11.56,
+          "3mo": -10.8,
+          "ytd": 101.88,
+          "1y": 106.97
         }
       },
       "WMT": {
         "name": "Walmart Inc.",
         "sector": "Cons. Defensive",
-        "marketCap": 998044008448,
+        "marketCap": 1003745312768,
         "currency": "USD",
         "changes": {
-          "1d": -0.47,
-          "1w": -5.33,
-          "1mo": -2.42,
-          "3mo": 17.64,
-          "ytd": 12.49,
-          "1y": 10.68
+          "1d": 0.57,
+          "1w": -2.51,
+          "1mo": -0.75,
+          "3mo": 19.53,
+          "ytd": 13.13,
+          "1y": 11.05
         }
       },
       "MRK": {
         "name": "Merck & Company, Inc.",
         "sector": "Healthcare",
-        "marketCap": 351913836544,
+        "marketCap": 356375920640,
         "currency": "USD",
         "changes": {
-          "1d": 0.02,
-          "1w": 1.01,
-          "1mo": -5.06,
-          "3mo": -4.48,
-          "ytd": 36.87,
-          "1y": 45.65
+          "1d": 1.27,
+          "1w": 1.69,
+          "1mo": -1.62,
+          "3mo": -2.05,
+          "ytd": 38.6,
+          "1y": 49.22
         }
       },
       "CVX": {
         "name": "Chevron Corporation",
         "sector": "Energy",
-        "marketCap": 414309679104,
+        "marketCap": 414270652416,
         "currency": "USD",
         "changes": {
-          "1d": -1.55,
-          "1w": -0.06,
-          "1mo": -1.32,
-          "3mo": 2.63,
-          "ytd": 41.16,
-          "1y": 44.54
+          "1d": -0.01,
+          "1w": 0.15,
+          "1mo": 0.54,
+          "3mo": 2.04,
+          "ytd": 41.15,
+          "1y": 46.7
         }
       },
       "ORCL": {
         "name": "Oracle Corporation",
         "sector": "Technology",
-        "marketCap": 335745974272,
+        "marketCap": 304038871040,
         "currency": "USD",
         "changes": {
-          "1d": 0.47,
-          "1w": 0.52,
-          "1mo": -12.96,
-          "3mo": -31.93,
-          "ytd": -44.24,
-          "1y": -49.08
+          "1d": -9.44,
+          "1w": -11.7,
+          "1mo": -15.32,
+          "3mo": -39.77,
+          "ytd": -49.5,
+          "1y": -54.58
         }
       },
       "PEP": {
         "name": "Pepsico, Inc.",
         "sector": "Cons. Defensive",
-        "marketCap": 190116003840,
+        "marketCap": 188289941504,
         "currency": "USD",
         "changes": {
-          "1d": -1.32,
-          "1w": -3.52,
-          "1mo": -2.04,
-          "3mo": 1.37,
-          "ytd": 1.07,
-          "1y": -1.19
+          "1d": 0.1,
+          "1w": -1.79,
+          "1mo": -2.14,
+          "3mo": NaN,
+          "ytd": 1.18,
+          "1y": -0.77
         }
       },
       "TMO": {
         "name": "Thermo Fisher Scientific Inc",
         "sector": "Healthcare",
-        "marketCap": 257326989312,
+        "marketCap": 261554552832,
         "currency": "USD",
         "changes": {
-          "1d": -1.14,
-          "1w": 1.68,
-          "1mo": -1.65,
-          "3mo": 13.24,
-          "ytd": 17.54,
-          "1y": 21.16
+          "1d": 1.64,
+          "1w": 2.62,
+          "1mo": 4.28,
+          "3mo": 17.15,
+          "ytd": 19.47,
+          "1y": 23.68
         }
       },
       "ACN": {
         "name": "Accenture plc",
         "sector": "Technology",
-        "marketCap": 147507150848,
+        "marketCap": 151600955392,
         "currency": "USD",
         "changes": {
-          "1d": 6.06,
-          "1w": 3.25,
-          "1mo": -5.51,
-          "3mo": 34.8,
-          "ytd": -1.18,
-          "1y": -4.62
+          "1d": 2.78,
+          "1w": 7.67,
+          "1mo": -3.22,
+          "3mo": 44.49,
+          "ytd": 1.57,
+          "1y": -0.96
         }
       },
       "ADBE": {
         "name": "Adobe Inc.",
         "sector": "Technology",
-        "marketCap": 84771651584,
+        "marketCap": 85079121920,
         "currency": "USD",
         "changes": {
-          "1d": -2.24,
-          "1w": -7.23,
-          "1mo": -12.34,
-          "3mo": -18.27,
-          "ytd": -34.65,
-          "1y": -33.74
+          "1d": 0.36,
+          "1w": -3.46,
+          "1mo": -11.3,
+          "3mo": -15.03,
+          "ytd": -34.41,
+          "1y": -36.87
         }
       },
       "MCD": {
         "name": "McDonald's Corporation",
         "sector": "Cons. Cyclical",
-        "marketCap": 198325518336,
+        "marketCap": 200894578688,
         "currency": "USD",
         "changes": {
-          "1d": 0.86,
-          "1w": 0.12,
-          "1mo": 0.98,
-          "3mo": 10.67,
-          "ytd": -4.86,
-          "1y": -6.49
+          "1d": 1.3,
+          "1w": 2.95,
+          "1mo": 3.09,
+          "3mo": 12.05,
+          "ytd": -3.63,
+          "1y": -6.1
         }
       },
       "QCOM": {
         "name": "QUALCOMM Incorporated",
         "sector": "Technology",
-        "marketCap": 180862091264,
+        "marketCap": 173307904000,
         "currency": "USD",
         "changes": {
-          "1d": 2.02,
-          "1w": -5.19,
-          "1mo": -1.86,
-          "3mo": NaN,
-          "ytd": -0.2,
-          "1y": -0.99
+          "1d": -4.18,
+          "1w": -4.6,
+          "1mo": 3.9,
+          "3mo": -6.45,
+          "ytd": -4.37,
+          "1y": NaN
         }
       },
       "CSCO": {
         "name": "Cisco Systems, Inc.",
         "sector": "Technology",
-        "marketCap": 429963378688,
+        "marketCap": 431540371456,
         "currency": "USD",
         "changes": {
-          "1d": 7.51,
-          "1w": 12.39,
-          "1mo": 5.26,
-          "3mo": 0.26,
-          "ytd": 45.3,
-          "1y": 42.85
+          "1d": 0.37,
+          "1w": 11.55,
+          "1mo": 14.35,
+          "3mo": 0.65,
+          "ytd": 45.84,
+          "1y": 42.99
         }
       },
       "IBM": {
         "name": "International Business Machines",
         "sector": "Technology",
-        "marketCap": 259596353536,
+        "marketCap": 255759138816,
         "currency": "USD",
         "changes": {
-          "1d": 8.71,
-          "1w": 10.72,
-          "1mo": 8.75,
-          "3mo": 17.74,
-          "ytd": -3.19,
-          "1y": -8.37
+          "1d": -1.48,
+          "1w": 10.34,
+          "1mo": 10.27,
+          "3mo": 17.4,
+          "ytd": -4.62,
+          "1y": -9.71
         }
       },
       "TXN": {
         "name": "Texas Instruments Incorporated",
         "sector": "Technology",
-        "marketCap": 269224148992,
+        "marketCap": 257856847872,
         "currency": "USD",
         "changes": {
-          "1d": 3.43,
-          "1w": 4.53,
-          "1mo": -5.41,
-          "3mo": 14.56,
-          "ytd": 69.59,
-          "1y": 67.14
+          "1d": -4.22,
+          "1w": -0.79,
+          "1mo": 1.45,
+          "3mo": 9.52,
+          "ytd": 62.43,
+          "1y": 57.96
         }
       },
       "NEE": {
@@ -554,152 +554,152 @@
         "marketCap": 183388454912,
         "currency": "USD",
         "changes": {
-          "1d": -0.03,
-          "1w": 2.93,
-          "1mo": -0.42,
-          "3mo": 5.58,
+          "1d": 0.0,
+          "1w": 2.87,
+          "1mo": -0.19,
+          "3mo": 5.07,
           "ytd": 11.21,
-          "1y": 7.93
+          "1y": 8.27
         }
       },
       "PM": {
         "name": "Philip Morris International Inc",
         "sector": "Cons. Defensive",
-        "marketCap": 293105205248,
+        "marketCap": 297110929408,
         "currency": "USD",
         "changes": {
-          "1d": 1.35,
-          "1w": 0.13,
-          "1mo": -10.99,
-          "3mo": 3.91,
-          "ytd": 20.36,
-          "1y": 31.04
+          "1d": 1.37,
+          "1w": 4.19,
+          "1mo": -5.4,
+          "3mo": 4.07,
+          "ytd": 22.01,
+          "1y": 33.52
         }
       },
       "GE": {
         "name": "GE Aerospace",
         "sector": "Industrials",
-        "marketCap": 350864310272,
+        "marketCap": 348053602304,
         "currency": "USD",
         "changes": {
-          "1d": 0.41,
-          "1w": 4.82,
-          "1mo": 3.06,
-          "3mo": 0.87,
-          "ytd": 6.31,
-          "1y": 16.96
+          "1d": -0.8,
+          "1w": 1.54,
+          "1mo": 7.02,
+          "3mo": 0.72,
+          "ytd": 5.45,
+          "1y": 19.26
         }
       },
       "RTX": {
         "name": "RTX Corporation",
         "sector": "Industrials",
-        "marketCap": 277296545792,
+        "marketCap": 278335586304,
         "currency": "USD",
         "changes": {
-          "1d": 0.85,
-          "1w": 3.53,
-          "1mo": 3.95,
-          "3mo": 2.73,
-          "ytd": 11.35,
-          "1y": 21.71
+          "1d": 0.37,
+          "1w": 3.64,
+          "1mo": 7.9,
+          "3mo": 4.14,
+          "ytd": 11.77,
+          "1y": 22.32
         }
       },
       "HON": {
         "name": "Honeywell International Inc.",
         "sector": "Industrials",
-        "marketCap": 75315527680,
+        "marketCap": 73862029312,
         "currency": "USD",
         "changes": {
-          "1d": 0.44,
-          "1w": 3.87,
-          "1mo": 4.2,
-          "3mo": 13.58,
-          "ytd": 17.45,
-          "1y": 19.68
+          "1d": -1.93,
+          "1w": 2.0,
+          "1mo": 8.2,
+          "3mo": 12.12,
+          "ytd": 15.19,
+          "1y": 17.92
         }
       },
       "INTC": {
         "name": "Intel Corporation",
         "sector": "Technology",
-        "marketCap": 335163883520,
+        "marketCap": 310980640768,
         "currency": "USD",
         "changes": {
-          "1d": 4.23,
-          "1w": 9.86,
-          "1mo": 8.22,
-          "3mo": -34.18,
-          "ytd": 60.13,
-          "1y": 55.7
+          "1d": -7.22,
+          "1w": -1.17,
+          "1mo": 11.98,
+          "3mo": -43.99,
+          "ytd": 48.58,
+          "1y": 41.29
         }
       },
       "AMGN": {
         "name": "Amgen Inc.",
         "sector": "Healthcare",
-        "marketCap": 258296053760,
+        "marketCap": 262531399680,
         "currency": "USD",
         "changes": {
-          "1d": -1.01,
-          "1w": 0.73,
-          "1mo": 0.38,
-          "3mo": 9.85,
-          "ytd": 49.59,
-          "1y": 44.08
+          "1d": 1.64,
+          "1w": 4.04,
+          "1mo": 6.06,
+          "3mo": 24.16,
+          "ytd": 52.04,
+          "1y": 51.0
         }
       },
       "INTU": {
         "name": "Intuit Inc.",
         "sector": "Technology",
-        "marketCap": 71798038528,
+        "marketCap": 72888795136,
         "currency": "USD",
         "changes": {
-          "1d": -1.45,
-          "1w": 0.21,
-          "1mo": -23.59,
-          "3mo": -17.71,
-          "ytd": -56.1,
-          "1y": -58.32
+          "1d": 1.52,
+          "1w": 2.26,
+          "1mo": -22.04,
+          "3mo": -12.85,
+          "ytd": -55.43,
+          "1y": -58.35
         }
       },
       "UNP": {
         "name": "Union Pacific Corporation",
         "sector": "Industrials",
-        "marketCap": 179439861760,
+        "marketCap": 179606241280,
         "currency": "USD",
         "changes": {
-          "1d": -0.52,
-          "1w": 1.37,
-          "1mo": -2.13,
-          "3mo": 4.26,
-          "ytd": 32.18,
-          "1y": 29.94
+          "1d": 0.57,
+          "1w": 1.54,
+          "1mo": 1.92,
+          "3mo": 5.28,
+          "ytd": 32.92,
+          "1y": 31.0
         }
       },
       "LOW": {
         "name": "Lowe's Companies, Inc.",
         "sector": "Cons. Cyclical",
-        "marketCap": 133574295552,
+        "marketCap": 134387810304,
         "currency": "USD",
         "changes": {
-          "1d": 0.68,
-          "1w": 0.69,
-          "1mo": 3.79,
-          "3mo": 17.19,
-          "ytd": -1.45,
-          "1y": -1.16
+          "1d": 0.61,
+          "1w": 1.21,
+          "1mo": 5.41,
+          "3mo": 20.04,
+          "ytd": -0.85,
+          "1y": -1.48
         }
       },
       "MDT": {
         "name": "Medtronic plc.",
         "sector": "Healthcare",
-        "marketCap": 118921453568,
+        "marketCap": 115354746880,
         "currency": "USD",
         "changes": {
-          "1d": -1.68,
-          "1w": -2.56,
-          "1mo": -11.42,
-          "3mo": -0.46,
-          "ytd": -0.73,
-          "1y": -5.82
+          "1d": 1.17,
+          "1w": -0.72,
+          "1mo": -10.28,
+          "3mo": 2.64,
+          "ytd": 0.44,
+          "1y": -4.13
         }
       }
     },
@@ -707,421 +707,421 @@
       "SHEL.L": {
         "name": "SHELL PLC ORD EUR0.07",
         "sector": "Energy",
-        "marketCap": 212411908096,
+        "marketCap": 211352240128,
         "currency": "GBp",
         "changes": {
-          "1d": 0.25,
-          "1w": 2.26,
-          "1mo": -0.53,
-          "3mo": 9.85,
-          "ytd": 36.85,
-          "1y": 34.9
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "AZN.L": {
         "name": "ASTRAZENECA PLC ORD SHS $0.25",
         "sector": "Healthcare",
-        "marketCap": 226993340416,
+        "marketCap": 225938702336,
         "currency": "GBp",
         "changes": {
-          "1d": 1.99,
-          "1w": 5.64,
-          "1mo": 4.36,
-          "3mo": 21.91,
-          "ytd": 7.7,
-          "1y": 8.32
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "HSBA.L": {
         "name": "HSBC HOLDINGS PLC ORD $0.50 (UK",
         "sector": "Financials",
-        "marketCap": 219656847360,
+        "marketCap": 218271449088,
         "currency": "GBp",
         "changes": {
-          "1d": -0.45,
-          "1w": 2.13,
-          "1mo": -2.42,
-          "3mo": -18.6,
-          "ytd": 7.97,
-          "1y": 19.77
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ULVR.L": {
         "name": "UNILEVER PLC ORD 3.5P",
         "sector": "Cons. Defensive",
-        "marketCap": 110661574656,
+        "marketCap": 109994024960,
         "currency": "GBp",
         "changes": {
-          "1d": 2.07,
-          "1w": 3.27,
-          "1mo": 3.4,
-          "3mo": 7.9,
-          "ytd": 6.6,
-          "1y": 8.56
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BP.L": {
         "name": "BP PLC $0.25",
         "sector": "Energy",
-        "marketCap": 87981187072,
+        "marketCap": 87548469248,
         "currency": "GBp",
         "changes": {
-          "1d": -0.04,
-          "1w": 1.23,
-          "1mo": -0.39,
-          "3mo": 5.5,
-          "ytd": 30.07,
-          "1y": 22.49
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "RIO.L": {
         "name": "RIO TINTO PLC ORD 10P",
         "sector": "Materials",
-        "marketCap": 99509125120,
+        "marketCap": 100371169280,
         "currency": "GBp",
         "changes": {
-          "1d": -0.87,
-          "1w": 3.8,
-          "1mo": -1.34,
-          "3mo": -19.93,
-          "ytd": 2.25,
-          "1y": 11.41
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "GSK.L": {
         "name": "GSK PLC ORD 31 1/4P",
         "sector": "Healthcare",
-        "marketCap": 81089921024,
+        "marketCap": 80901185536,
         "currency": "GBp",
         "changes": {
-          "1d": 1.6,
-          "1w": 3.38,
-          "1mo": 6.45,
-          "3mo": 8.96,
-          "ytd": 9.88,
-          "1y": 10.21
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "DGE.L": {
         "name": "DIAGEO PLC ORD 28 101/108P",
         "sector": "Cons. Defensive",
-        "marketCap": 45382615040,
+        "marketCap": 44982181888,
         "currency": "GBp",
         "changes": {
-          "1d": 2.72,
-          "1w": 6.39,
-          "1mo": 12.46,
-          "3mo": 23.13,
-          "ytd": 26.94,
-          "1y": 21.32
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "LSEG.L": {
         "name": "LONDON STOCK EXCHANGE GROUP PLC",
         "sector": "Financials",
-        "marketCap": 50135920640,
+        "marketCap": 50350481408,
         "currency": "GBp",
         "changes": {
-          "1d": 1.79,
-          "1w": -0.14,
-          "1mo": 7.41,
-          "3mo": 19.08,
-          "ytd": 19.46,
-          "1y": 21.02
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "NG.L": {
         "name": "NATIONAL GRID PLC ORD 12 204/47",
         "sector": "Utilities",
-        "marketCap": 64647000064,
+        "marketCap": 64445923328,
         "currency": "GBp",
         "changes": {
-          "1d": 1.46,
-          "1w": 2.67,
-          "1mo": 1.67,
-          "3mo": 11.74,
-          "ytd": 11.14,
-          "1y": 12.6
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BARC.L": {
         "name": "BARCLAYS PLC ORD 25P",
         "sector": "Financials",
-        "marketCap": 55131406336,
+        "marketCap": 54707519488,
         "currency": "GBp",
         "changes": {
-          "1d": 0.28,
-          "1w": 1.23,
-          "1mo": -4.26,
-          "3mo": -16.2,
-          "ytd": -13.18,
-          "1y": -5.22
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "LLOY.L": {
         "name": "LLOYDS BANKING GROUP PLC ORD 10",
         "sector": "Financials",
-        "marketCap": 53883527168,
+        "marketCap": 53772918784,
         "currency": "GBp",
         "changes": {
-          "1d": -0.24,
-          "1w": -1.11,
-          "1mo": -2.47,
-          "3mo": -15.63,
-          "ytd": -4.24,
-          "1y": -1.99
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "CPG.L": {
         "name": "COMPASS GROUP PLC ORD 11 1/20P",
         "sector": "Cons. Cyclical",
-        "marketCap": 62826848256,
+        "marketCap": 62885310464,
         "currency": "USD",
         "changes": {
-          "1d": 1.57,
-          "1w": 3.91,
-          "1mo": 7.57,
-          "3mo": 20.12,
-          "ytd": 19.41,
-          "1y": 59.1
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "REL.L": {
         "name": "RELX PLC ORD 14 51/116P",
         "sector": "Industrials",
-        "marketCap": 55399993344,
+        "marketCap": 56162459648,
         "currency": "GBp",
         "changes": {
-          "1d": 3.16,
-          "1w": 4.2,
-          "1mo": 4.55,
-          "3mo": 22.02,
-          "ytd": 7.2,
-          "1y": 5.37
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "NWG.L": {
         "name": "NATWEST GROUP PLC ORD 107.69P",
         "sector": "Financials",
-        "marketCap": 46524887040,
+        "marketCap": 46225035264,
         "currency": "GBp",
         "changes": {
-          "1d": 0.51,
-          "1w": -1.21,
-          "1mo": -3.5,
-          "3mo": -15.75,
-          "ytd": -10.29,
-          "1y": -5.73
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "PRU.L": {
         "name": "PRUDENTIAL PLC ORD 5P",
         "sector": "Financials",
-        "marketCap": 23734151168,
+        "marketCap": 23563855872,
         "currency": "GBp",
         "changes": {
-          "1d": 1.12,
-          "1w": 1.37,
-          "1mo": 1.08,
-          "3mo": -4.58,
-          "ytd": -15.52,
-          "1y": -10.93
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "VOD.L": {
         "name": "VODAFONE GROUP PLC ORD USD0.20 ",
         "sector": "Comm. Services",
-        "marketCap": 24421890048,
+        "marketCap": 24607254528,
         "currency": "GBp",
         "changes": {
-          "1d": -0.28,
-          "1w": 1.05,
-          "1mo": -12.98,
-          "3mo": -16.07,
-          "ytd": 6.25,
-          "1y": 10.64
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "AAL.L": {
         "name": "ANGLO AMERICAN PLC ORD USD0.623",
         "sector": "Materials",
-        "marketCap": 37582438400,
+        "marketCap": 38059249664,
         "currency": "GBp",
         "changes": {
-          "1d": -1.7,
-          "1w": 3.77,
-          "1mo": -7.75,
-          "3mo": -15.81,
-          "ytd": 15.39,
-          "1y": 18.91
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ANTO.L": {
         "name": "ANTOFAGASTA PLC ORD 5P",
         "sector": "Materials",
-        "marketCap": 28688431104,
+        "marketCap": 29082771456,
         "currency": "GBp",
         "changes": {
-          "1d": -1.49,
-          "1w": 4.53,
-          "1mo": -10.41,
-          "3mo": -25.67,
-          "ytd": -10.61,
-          "1y": -2.37
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "WPP.L": {
         "name": "WPP PLC ORD 10P",
         "sector": "Comm. Services",
-        "marketCap": 4368245248,
+        "marketCap": 4511484416,
         "currency": "GBp",
         "changes": {
-          "1d": 1.31,
-          "1w": 1.92,
-          "1mo": -3.38,
-          "3mo": 8.05,
-          "ytd": 20.06,
-          "1y": 39.3
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "IMB.L": {
         "name": "IMPERIAL BRANDS PLC ORD 10P",
         "sector": "Cons. Defensive",
-        "marketCap": 26800758784,
+        "marketCap": 26741268480,
         "currency": "GBp",
         "changes": {
-          "1d": 0.95,
-          "1w": 1.26,
-          "1mo": 21.04,
-          "3mo": 44.82,
-          "ytd": 15.39,
-          "1y": 9.27
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ABF.L": {
         "name": "ASSOCIATED BRITISH FOODS PLC OR",
         "sector": "Cons. Defensive",
-        "marketCap": 13609885696,
+        "marketCap": 13679841280,
         "currency": "GBp",
         "changes": {
-          "1d": -0.21,
-          "1w": -0.51,
-          "1mo": -3.74,
-          "3mo": -6.11,
-          "ytd": -8.44,
-          "1y": -8.42
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BATS.L": {
         "name": "BRITISH AMERICAN TOBACCO PLC OR",
         "sector": "Cons. Defensive",
-        "marketCap": 100684447744,
+        "marketCap": 100190789632,
         "currency": "GBp",
         "changes": {
-          "1d": 2.24,
-          "1w": 1.73,
-          "1mo": 1.01,
-          "3mo": 13.74,
-          "ytd": 12.03,
-          "1y": 8.1
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BT-A.L": {
         "name": "BT GROUP PLC ORD 5P",
         "sector": "Comm. Services",
-        "marketCap": 20436410368,
+        "marketCap": 20594067456,
         "currency": "GBp",
         "changes": {
-          "1d": 1.52,
-          "1w": 2.72,
-          "1mo": -10.45,
-          "3mo": 2.72,
-          "ytd": 12.9,
-          "1y": 15.62
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "EXPN.L": {
         "name": "EXPERIAN PLC ORD USD0.10",
         "sector": "Industrials",
-        "marketCap": 27913338880,
+        "marketCap": 28403200000,
         "currency": "GBp",
         "changes": {
-          "1d": 1.75,
-          "1w": 2.11,
-          "1mo": 3.1,
-          "3mo": 13.4,
-          "ytd": -4.21,
-          "1y": -3.72
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "LAND.L": {
         "name": "LAND SECURITIES GROUP PLC ORD 1",
         "sector": "Real Estate",
-        "marketCap": 5733225472,
+        "marketCap": 5695942656,
         "currency": "GBp",
         "changes": {
-          "1d": 1.02,
-          "1w": 0.73,
-          "1mo": 1.27,
-          "3mo": 4.4,
-          "ytd": 11.77,
-          "1y": 12.77
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SGE.L": {
         "name": "THE SAGE GROUP PLC ORD 1 4/77P",
         "sector": "Technology",
-        "marketCap": 10231360512,
+        "marketCap": 10470032384,
         "currency": "GBp",
         "changes": {
-          "1d": 0.35,
-          "1w": -1.13,
-          "1mo": -4.46,
-          "3mo": 8.04,
-          "ytd": 8.22,
-          "1y": 6.74
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SMT.L": {
         "name": "SCOTTISH MORTGAGE INVESTMENT TR",
         "sector": "",
-        "marketCap": 15664710656,
+        "marketCap": 15692123136,
         "currency": "GBp",
         "changes": {
-          "1d": -0.57,
-          "1w": 1.97,
-          "1mo": 0.99,
-          "3mo": 1.42,
-          "ytd": 28.71,
-          "1y": 43.12
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SSE.L": {
         "name": "SSE PLC ORD 50P",
         "sector": "Utilities",
-        "marketCap": 33681432576,
+        "marketCap": 33608658944,
         "currency": "GBp",
         "changes": {
-          "1d": 1.17,
-          "1w": 5.75,
-          "1mo": 5.99,
-          "3mo": 15.66,
-          "ytd": 24.5,
-          "1y": 26.89
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SVT.L": {
         "name": "SEVERN TRENT PLC ORD 97 17/19P",
         "sector": "Utilities",
-        "marketCap": 10159227904,
+        "marketCap": 10175201280,
         "currency": "GBp",
         "changes": {
-          "1d": 0.92,
-          "1w": 2.46,
-          "1mo": 1.12,
-          "3mo": 12.78,
-          "ytd": 19.59,
-          "1y": 19.46
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       }
     },
@@ -1425,7 +1425,7 @@
       "6758.T": {
         "name": "SONY GROUP CORPORATION",
         "sector": "Technology",
-        "marketCap": 24752592781312,
+        "marketCap": 24696682708992,
         "currency": "JPY",
         "changes": {
           "1d": -2.12,
@@ -2017,7 +2017,7 @@
       "0005.HK": {
         "name": "HSBC HOLDINGS",
         "sector": "Financials",
-        "marketCap": 2206667636736,
+        "marketCap": 2206280187904,
         "currency": "HKD",
         "changes": {
           "1d": -2.27,
@@ -2539,29 +2539,29 @@
       "ASML.AS": {
         "name": "ASML HOLDING",
         "sector": "Technology",
-        "marketCap": 479922126848,
+        "marketCap": 475990884352,
         "currency": "EUR",
         "changes": {
-          "1d": -1.47,
-          "1w": 1.9,
-          "1mo": -6.91,
-          "3mo": -15.03,
-          "ytd": 27.02,
-          "1y": 30.87
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "MC.PA": {
         "name": "LVMH",
         "sector": "Cons. Cyclical",
-        "marketCap": 195614261248,
+        "marketCap": 194608463872,
         "currency": "EUR",
         "changes": {
-          "1d": -0.03,
-          "1w": 2.17,
-          "1mo": -2.87,
-          "3mo": -5.78,
-          "ytd": -35.98,
-          "1y": -35.1
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ROG.SW": {
@@ -2581,15 +2581,15 @@
       "NESN.SW": {
         "name": "NESTLE N",
         "sector": "Cons. Defensive",
-        "marketCap": 228335960064,
+        "marketCap": 227229892608,
         "currency": "CHF",
         "changes": {
-          "1d": 1.72,
-          "1w": 2.25,
-          "1mo": 3.34,
-          "3mo": 13.36,
-          "ytd": 20.87,
-          "1y": 16.56
+          "1d": 1.23,
+          "1w": 1.75,
+          "1mo": 2.84,
+          "3mo": 12.81,
+          "ytd": 20.29,
+          "1y": 15.99
         }
       },
       "LVMH.PA": {
@@ -2609,211 +2609,211 @@
       "SIE.DE": {
         "name": "SIEMENS AG                    N",
         "sector": "Industrials",
-        "marketCap": 203930714112,
+        "marketCap": 204656705536,
         "currency": "EUR",
         "changes": {
-          "1d": -0.89,
-          "1w": 5.52,
-          "1mo": -3.19,
-          "3mo": -2.13,
-          "ytd": 13.03,
-          "1y": 18.39
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SAP.DE": {
         "name": "SAP SE                        I",
         "sector": "Technology",
-        "marketCap": 218698629120,
+        "marketCap": 220522266624,
         "currency": "EUR",
         "changes": {
-          "1d": 1.89,
-          "1w": -1.47,
-          "1mo": -11.55,
-          "3mo": 2.08,
-          "ytd": -4.55,
-          "1y": -8.28
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SAN.MC": {
         "name": "BANCO SANTANDER S.A.",
         "sector": "Financials",
-        "marketCap": 155151417344,
+        "marketCap": 153336266752,
         "currency": "EUR",
         "changes": {
-          "1d": -0.7,
-          "1w": -0.72,
-          "1mo": 0.37,
-          "3mo": -15.29,
-          "ytd": 7.61,
-          "1y": 16.34
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BNP.PA": {
         "name": "BNP PARIBAS ACT.A",
         "sector": "Financials",
-        "marketCap": 102771916800,
+        "marketCap": 102410240000,
         "currency": "EUR",
         "changes": {
-          "1d": 0.29,
-          "1w": 2.66,
-          "1mo": 2.26,
-          "3mo": -7.31,
-          "ytd": 21.78,
-          "1y": 31.81
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "AI.PA": {
         "name": "AIR LIQUIDE",
         "sector": "Materials",
-        "marketCap": 124618031104,
+        "marketCap": 123562164224,
         "currency": "EUR",
         "changes": {
-          "1d": 0.65,
-          "1w": 1.89,
-          "1mo": 4.57,
-          "3mo": 14.95,
-          "ytd": 38.45,
-          "1y": 34.89
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "TTE.PA": {
         "name": "TOTALENERGIES",
         "sector": "Energy",
-        "marketCap": 177651515392,
+        "marketCap": 176251142144,
         "currency": "EUR",
         "changes": {
-          "1d": 0.33,
-          "1w": 2.59,
-          "1mo": -0.47,
-          "3mo": 7.93,
-          "ytd": 49.81,
-          "1y": 49.23
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "OR.PA": {
         "name": "L'OREAL",
         "sector": "Cons. Defensive",
-        "marketCap": 248498126848,
+        "marketCap": 247404806144,
         "currency": "EUR",
         "changes": {
-          "1d": 1.91,
-          "1w": 4.45,
-          "1mo": 4.77,
-          "3mo": 21.37,
-          "ytd": 30.27,
-          "1y": 28.82
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ABI.BR": {
         "name": "AB INBEV",
         "sector": "Cons. Defensive",
-        "marketCap": 143195062272,
+        "marketCap": 142604320768,
         "currency": "EUR",
         "changes": {
-          "1d": 0.89,
-          "1w": 1.96,
-          "1mo": -2.89,
-          "3mo": 5.89,
-          "ytd": 36.33,
-          "1y": 41.15
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BAYN.DE": {
         "name": "Bayer AG                      N",
         "sector": "Healthcare",
-        "marketCap": 54161039360,
+        "marketCap": 54269108224,
         "currency": "EUR",
         "changes": {
-          "1d": 1.01,
-          "1w": 4.85,
-          "1mo": 1.64,
-          "3mo": 12.86,
-          "ytd": 45.49,
-          "1y": 64.67
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "DTE.DE": {
         "name": "DEUTSCHE TELEKOM AG           N",
         "sector": "Comm. Services",
-        "marketCap": 131760914432,
+        "marketCap": 131139174400,
         "currency": "EUR",
         "changes": {
-          "1d": 1.7,
-          "1w": 1.77,
-          "1mo": 2.95,
-          "3mo": -2.99,
-          "ytd": 2.24,
-          "1y": 3.85
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "IBE.MC": {
         "name": "ACCIONES IBERDROLA",
         "sector": "Utilities",
-        "marketCap": 158983553024,
+        "marketCap": 158120591360,
         "currency": "EUR",
         "changes": {
-          "1d": 1.01,
-          "1w": 1.87,
-          "1mo": 5.97,
-          "3mo": 20.41,
-          "ytd": 32.94,
-          "1y": 38.17
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ALV.DE": {
         "name": "Allianz SE                    v",
         "sector": "Financials",
-        "marketCap": 175702491136,
+        "marketCap": 174842314752,
         "currency": "EUR",
         "changes": {
-          "1d": 1.21,
-          "1w": 0.64,
-          "1mo": 2.49,
-          "3mo": 4.26,
-          "ytd": 26.75,
-          "1y": 33.97
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ADS.DE": {
         "name": "adidas AG                     N",
         "sector": "Cons. Cyclical",
-        "marketCap": 28985829376,
+        "marketCap": 29011191808,
         "currency": "EUR",
         "changes": {
-          "1d": 0.18,
-          "1w": 0.62,
-          "1mo": -2.78,
-          "3mo": 14.95,
-          "ytd": 4.34,
-          "1y": 8.05
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BBVA.MC": {
         "name": "BANCO BILBAO VIZCAYA ARGENTARIA",
         "sector": "Financials",
-        "marketCap": 120226086912,
+        "marketCap": 118862356480,
         "currency": "EUR",
         "changes": {
-          "1d": -0.63,
-          "1w": -0.5,
-          "1mo": -1.78,
-          "3mo": -11.81,
-          "ytd": 13.48,
-          "1y": 21.11
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BMW.DE": {
         "name": "BAYERISCHE MOTOREN WERKE AG   S",
         "sector": "Cons. Cyclical",
-        "marketCap": 33812848640,
+        "marketCap": 33931075584,
         "currency": "EUR",
         "changes": {
-          "1d": 1.2,
-          "1w": -2.26,
-          "1mo": -6.2,
-          "3mo": -8.92,
-          "ytd": -37.19,
-          "1y": -35.07
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       }
     },
@@ -2821,197 +2821,197 @@
       "VALE3.SA": {
         "name": "VALE        ON      NM",
         "sector": "Materials",
-        "marketCap": 245770354688,
+        "marketCap": 248536612864,
         "currency": "BRL",
         "changes": {
-          "1d": 0.87,
-          "1w": 0.98,
-          "1mo": -4.15,
-          "3mo": -26.39,
-          "ytd": -17.97,
-          "1y": -11.62
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "PETR4.SA": {
         "name": "PETROBRAS   PN      N2",
         "sector": "Energy",
-        "marketCap": 565531705344,
+        "marketCap": 570860437504,
         "currency": "BRL",
         "changes": {
-          "1d": -1.0,
-          "1w": -1.78,
-          "1mo": -18.38,
-          "3mo": -12.97,
-          "ytd": 43.34,
-          "1y": 40.54
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ITUB4.SA": {
-        "name": "ITAUUNIBANCOPN      N1",
+        "name": "ITAUUNIBANCOPN  EJ  N1",
         "sector": "Financials",
-        "marketCap": 448045350912,
+        "marketCap": 449808891904,
         "currency": "BRL",
         "changes": {
-          "1d": -1.67,
-          "1w": -4.83,
-          "1mo": 5.66,
-          "3mo": -2.9,
-          "ytd": 6.13,
-          "1y": 7.21
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BBDC4.SA": {
-        "name": "BRADESCO    PN      N1",
+        "name": "BRADESCO    PN  EJ  N1",
         "sector": "Financials",
-        "marketCap": 162456240128,
+        "marketCap": 160111509504,
         "currency": "BRL",
         "changes": {
-          "1d": -2.48,
-          "1w": -9.35,
-          "1mo": 7.42,
-          "3mo": -16.52,
-          "ytd": -14.86,
-          "1y": -16.61
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ABEV3.SA": {
         "name": "AMBEV S/A   ON",
         "sector": "Cons. Defensive",
-        "marketCap": 246161817600,
+        "marketCap": 250323599360,
         "currency": "BRL",
         "changes": {
-          "1d": 0.44,
-          "1w": -1.78,
-          "1mo": 8.64,
-          "3mo": 1.8,
-          "ytd": 17.86,
-          "1y": 19.99
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "WEGE3.SA": {
         "name": "WEG         ON      NM",
         "sector": "Industrials",
-        "marketCap": 205385875456,
+        "marketCap": 208071196672,
         "currency": "BRL",
         "changes": {
-          "1d": 0.66,
-          "1w": -1.84,
-          "1mo": -0.45,
-          "3mo": -5.78,
-          "ytd": 2.12,
-          "1y": 13.31
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "B3SA3.SA": {
         "name": "B3          ON      NM",
         "sector": "Financials",
-        "marketCap": 79182569472,
+        "marketCap": 77392011264,
         "currency": "BRL",
         "changes": {
-          "1d": -2.39,
-          "1w": -7.6,
-          "1mo": 16.97,
-          "3mo": -7.1,
-          "ytd": 22.3,
-          "1y": 14.18
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "RENT3.SA": {
         "name": "LOCALIZA    ON      NM",
         "sector": "Industrials",
-        "marketCap": 32458973184,
+        "marketCap": 31530944512,
         "currency": "BRL",
         "changes": {
-          "1d": -0.1,
-          "1w": -15.21,
-          "1mo": 7.19,
-          "3mo": -18.88,
-          "ytd": -29.69,
-          "1y": -34.55
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SUZB3.SA": {
-        "name": "SUZANO S.A. ON  ATZ NM",
+        "name": "SUZANO S.A. ON      NM",
         "sector": "Materials",
-        "marketCap": 64062283776,
+        "marketCap": 64517496832,
         "currency": "BRL",
         "changes": {
-          "1d": 1.8,
-          "1w": 0.17,
-          "1mo": 1.74,
-          "3mo": 11.28,
-          "ytd": 0.4,
-          "1y": 8.69
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "RDOR3.SA": {
         "name": "REDE D OR   ON      NM",
         "sector": "Healthcare",
-        "marketCap": 83979190272,
+        "marketCap": 83675783168,
         "currency": "BRL",
         "changes": {
-          "1d": -0.18,
-          "1w": -2.07,
-          "1mo": 23.84,
-          "3mo": 4.15,
-          "ytd": -2.86,
-          "1y": -6.64
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "GGBR4.SA": {
         "name": "GERDAU      PN      N1",
         "sector": "Materials",
-        "marketCap": 49329111040,
+        "marketCap": 50368651264,
         "currency": "BRL",
         "changes": {
-          "1d": 0.36,
-          "1w": -2.86,
-          "1mo": -0.02,
-          "3mo": 1.37,
-          "ytd": 27.16,
-          "1y": 32.86
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BRAP4.SA": {
         "name": "BRADESPAR   PN      N1",
         "sector": "Financials",
-        "marketCap": 6415336448,
+        "marketCap": 6372095488,
         "currency": "BRL",
         "changes": {
-          "1d": -0.55,
-          "1w": -2.63,
-          "1mo": -5.59,
-          "3mo": -24.32,
-          "ytd": -15.04,
-          "1y": -9.71
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "EQTL3.SA": {
-        "name": "EQUATORIAL  ON      NM",
+        "name": "EQUATORIAL  ON  EJ  NM",
         "sector": "Utilities",
-        "marketCap": 46633807872,
+        "marketCap": 45905158144,
         "currency": "BRL",
         "changes": {
-          "1d": -1.41,
-          "1w": -3.48,
-          "1mo": 15.42,
-          "3mo": -4.62,
-          "ytd": -3.08,
-          "1y": -7.25
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "CMIG4.SA": {
         "name": "CEMIG       PN      N1",
         "sector": "Utilities",
-        "marketCap": 31867998208,
+        "marketCap": 31982426112,
         "currency": "BRL",
         "changes": {
-          "1d": -0.8,
-          "1w": -1.59,
-          "1mo": 12.98,
-          "3mo": 0.26,
-          "ytd": 6.45,
-          "1y": 8.66
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "CPLE6.SA": {
@@ -3031,29 +3031,29 @@
       "CSAN3.SA": {
         "name": "COSAN       ON      NM",
         "sector": "Energy",
-        "marketCap": 14282478592,
+        "marketCap": 14677022720,
         "currency": "BRL",
         "changes": {
-          "1d": -2.69,
-          "1w": -5.97,
-          "1mo": 59.47,
-          "3mo": -5.24,
-          "ytd": -31.05,
-          "1y": -44.31
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "PRIO3.SA": {
-        "name": "PRIO        ON  ATZ NM",
+        "name": "PRIO        ON      NM",
         "sector": "Energy",
-        "marketCap": 48707559424,
+        "marketCap": 47496404992,
         "currency": "BRL",
         "changes": {
-          "1d": -1.19,
-          "1w": -0.65,
-          "1mo": -9.62,
-          "3mo": 0.05,
-          "ytd": 47.34,
-          "1y": 56.45
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ELET3.SA": {
@@ -3085,17 +3085,17 @@
         }
       },
       "MGLU3.SA": {
-        "name": "MAGAZ LUIZA ON      NM",
+        "name": "MAGAZ LUIZA ON  ATZ NM",
         "sector": "Cons. Cyclical",
         "marketCap": 7694895104,
         "currency": "BRL",
         "changes": {
-          "1d": -7.29,
-          "1w": -6.33,
-          "1mo": 94.89,
-          "3mo": 78.42,
-          "ytd": 13.4,
-          "1y": -6.46
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       }
     },
@@ -3103,155 +3103,155 @@
       "GARAN.IS": {
         "name": "GARANTI BANKASI",
         "sector": "Financials",
-        "marketCap": 591779987456,
+        "marketCap": 585900032000,
         "currency": "TRY",
         "changes": {
-          "1d": 0.64,
-          "1w": 0.5,
-          "1mo": 2.47,
-          "3mo": 7.23,
-          "ytd": -2.07,
-          "1y": 6.69
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "AKBNK.IS": {
         "name": "AKBANK",
         "sector": "Financials",
-        "marketCap": 306540019712,
+        "marketCap": 301340000256,
         "currency": "TRY",
         "changes": {
-          "1d": -0.42,
-          "1w": -0.84,
-          "1mo": -10.95,
-          "3mo": -17.95,
-          "ytd": -17.23,
-          "1y": -5.53
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "THYAO.IS": {
         "name": "TURK HAVA YOLLARI",
         "sector": "Industrials",
-        "marketCap": 436729184256,
+        "marketCap": 435356893184,
         "currency": "TRY",
         "changes": {
-          "1d": -0.24,
-          "1w": 0.87,
-          "1mo": 9.27,
-          "3mo": 7.52,
-          "ytd": 16.04,
-          "1y": 17.87
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "EREGL.IS": {
         "name": "EREGLI DEMIR CELIK",
         "sector": "Materials",
-        "marketCap": 202059595776,
+        "marketCap": 203269521408,
         "currency": "TRY",
         "changes": {
-          "1d": -0.33,
-          "1w": -7.96,
-          "1mo": -5.59,
-          "3mo": -19.19,
-          "ytd": 25.8,
-          "1y": 28.13
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "BIMAS.IS": {
         "name": "BIM MAGAZALAR",
         "sector": "Cons. Defensive",
-        "marketCap": 437517778944,
+        "marketCap": 441363431424,
         "currency": "TRY",
         "changes": {
-          "1d": 1.09,
-          "1w": -0.27,
-          "1mo": -0.74,
-          "3mo": -10.53,
-          "ytd": 37.73,
-          "1y": 42.76
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SAHOL.IS": {
         "name": "SABANCI HOLDING",
         "sector": "Financials",
-        "marketCap": 158602936320,
+        "marketCap": 157982605312,
         "currency": "TRY",
         "changes": {
-          "1d": -0.78,
-          "1w": 1.99,
-          "1mo": -11.02,
-          "3mo": -17.17,
-          "ytd": -11.34,
-          "1y": -5.71
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "TUPRS.IS": {
         "name": "TUPRAS",
         "sector": "Energy",
-        "marketCap": 637769351168,
+        "marketCap": 644994826240,
         "currency": "TRY",
         "changes": {
-          "1d": 1.38,
-          "1w": -0.3,
-          "1mo": -3.57,
-          "3mo": -13.27,
-          "ytd": 87.57,
-          "1y": 78.04
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "KCHOL.IS": {
         "name": "KOC HOLDING",
         "sector": "Industrials",
-        "marketCap": 476327903232,
+        "marketCap": 477848895488,
         "currency": "TRY",
         "changes": {
-          "1d": 0.48,
-          "1w": -1.62,
-          "1mo": -7.44,
-          "3mo": -12.65,
-          "ytd": 11.51,
-          "1y": 15.14
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "TOASO.IS": {
         "name": "TOFAS OTO. FAB.",
         "sector": "Cons. Cyclical",
-        "marketCap": 123449999360,
+        "marketCap": 124449996800,
         "currency": "TRY",
         "changes": {
-          "1d": 2.15,
-          "1w": -2.22,
-          "1mo": 9.25,
-          "3mo": -9.97,
-          "ytd": 2.0,
-          "1y": 14.6
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "VESTL.IS": {
         "name": "VESTEL",
         "sector": "Cons. Cyclical",
-        "marketCap": 4062375424,
+        "marketCap": 4042248448,
         "currency": "TRY",
         "changes": {
-          "1d": -2.34,
-          "1w": 1.76,
-          "1mo": -10.23,
-          "3mo": -54.23,
-          "ytd": -58.84,
-          "1y": -62.34
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "SISE.IS": {
         "name": "SISE CAM",
         "sector": "Industrials",
-        "marketCap": 93723090944,
+        "marketCap": 93483696128,
         "currency": "TRY",
         "changes": {
-          "1d": -0.32,
-          "1w": -0.51,
-          "1mo": -12.02,
-          "3mo": -19.86,
-          "ytd": -18.94,
-          "1y": -13.31
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "HALKB.IS": {
@@ -3260,124 +3260,124 @@
         "marketCap": 268279627776,
         "currency": "TRY",
         "changes": {
-          "1d": 0.16,
-          "1w": 0.81,
-          "1mo": -7.48,
-          "3mo": -31.3,
-          "ytd": -3.11,
-          "1y": -3.26
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "VAKBN.IS": {
         "name": "VAKIFLAR BANKASI",
         "sector": "Financials",
-        "marketCap": 299659132928,
+        "marketCap": 296486043648,
         "currency": "TRY",
         "changes": {
-          "1d": -0.33,
-          "1w": 1.61,
-          "1mo": -4.06,
-          "3mo": -10.11,
-          "ytd": -4.61,
-          "1y": -3.51
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "YKBNK.IS": {
         "name": "YAPI VE KREDI BANK.",
         "sector": "Financials",
-        "marketCap": 272163979264,
+        "marketCap": 267264688128,
         "currency": "TRY",
         "changes": {
-          "1d": -1.53,
-          "1w": -1.59,
-          "1mo": -10.2,
-          "3mo": -10.25,
-          "ytd": -15.48,
-          "1y": -8.21
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "FROTO.IS": {
         "name": "FORD OTOSAN",
         "sector": "Cons. Cyclical",
-        "marketCap": 235811504128,
+        "marketCap": 234407886848,
         "currency": "TRY",
         "changes": {
-          "1d": 1.28,
-          "1w": -1.68,
-          "1mo": 2.6,
-          "3mo": -8.77,
-          "ytd": -23.8,
-          "1y": -19.37
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "OTKAR.IS": {
         "name": "OTOKAR",
         "sector": "Cons. Cyclical",
-        "marketCap": 35790000128,
+        "marketCap": 36209999872,
         "currency": "TRY",
         "changes": {
-          "1d": -0.25,
-          "1w": -3.48,
-          "1mo": -5.62,
-          "3mo": -4.41,
-          "ytd": -37.99,
-          "1y": -38.76
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "PGSUS.IS": {
         "name": "PEGASUS",
         "sector": "Industrials",
-        "marketCap": 75400003584,
+        "marketCap": 75050000384,
         "currency": "TRY",
         "changes": {
-          "1d": -0.33,
-          "1w": -0.26,
-          "1mo": 12.04,
-          "3mo": 1.41,
-          "ytd": -22.67,
-          "1y": -23.57
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "TCELL.IS": {
         "name": "TURKCELL",
         "sector": "Comm. Services",
-        "marketCap": 187174060032,
+        "marketCap": 185432899584,
         "currency": "TRY",
         "changes": {
-          "1d": -0.58,
-          "1w": -3.15,
-          "1mo": -8.46,
-          "3mo": -12.38,
-          "ytd": -10.42,
-          "1y": -9.81
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "ARCLK.IS": {
         "name": "ARCELIK",
         "sector": "Cons. Cyclical",
-        "marketCap": 40915341312,
+        "marketCap": 40746409984,
         "currency": "TRY",
         "changes": {
-          "1d": -0.41,
-          "1w": -3.27,
-          "1mo": -12.75,
-          "3mo": -33.5,
-          "ytd": -42.28,
-          "1y": -42.06
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       },
       "TTRAK.IS": {
         "name": "TURK TRAKTOR",
         "sector": "Industrials",
-        "marketCap": 30195181568,
+        "marketCap": 31220867072,
         "currency": "TRY",
         "changes": {
-          "1d": 0.0,
-          "1w": 1.26,
-          "1mo": -18.45,
-          "3mo": -29.74,
-          "ytd": -42.52,
-          "1y": -41.97
+          "1d": NaN,
+          "1w": NaN,
+          "1mo": NaN,
+          "3mo": NaN,
+          "ytd": NaN,
+          "1y": NaN
         }
       }
     },
@@ -3385,15 +3385,15 @@
       "NICE": {
         "name": "NICE Ltd",
         "sector": "Technology",
-        "marketCap": 4969114624,
+        "marketCap": 4876764672,
         "currency": "USD",
         "changes": {
-          "1d": -2.77,
-          "1w": -4.09,
-          "1mo": -13.01,
-          "3mo": -17.89,
-          "ytd": -22.61,
-          "1y": -19.54
+          "1d": -1.86,
+          "1w": -5.12,
+          "1mo": -11.44,
+          "3mo": -16.21,
+          "ytd": -24.05,
+          "1y": -19.94
         }
       },
       "CHECK": {
@@ -3427,57 +3427,57 @@
       "MNDY": {
         "name": "monday.com Ltd.",
         "sector": "Technology",
-        "marketCap": 2964684032,
+        "marketCap": 2921141504,
         "currency": "USD",
         "changes": {
-          "1d": -4.74,
-          "1w": -8.59,
-          "1mo": -27.55,
-          "3mo": -22.99,
-          "ytd": -51.1,
-          "1y": -54.68
+          "1d": -1.47,
+          "1w": -9.98,
+          "1mo": -26.36,
+          "3mo": -17.41,
+          "ytd": -51.82,
+          "1y": -55.97
         }
       },
       "GLBE": {
         "name": "Global-E Online Ltd.",
         "sector": "Cons. Cyclical",
-        "marketCap": 6208074752,
+        "marketCap": 6278621184,
         "currency": "USD",
         "changes": {
-          "1d": -2.79,
-          "1w": -3.2,
-          "1mo": -17.74,
-          "3mo": -3.67,
-          "ytd": -2.38,
-          "1y": -9.03
+          "1d": 1.14,
+          "1w": -1.4,
+          "1mo": -13.73,
+          "3mo": 1.22,
+          "ytd": -1.27,
+          "1y": -8.07
         }
       },
       "WIX": {
         "name": "Wix.com Ltd.",
         "sector": "Technology",
-        "marketCap": 2758790912,
+        "marketCap": 2733011712,
         "currency": "USD",
         "changes": {
-          "1d": -4.28,
-          "1w": -1.59,
-          "1mo": -20.26,
-          "3mo": -15.75,
-          "ytd": -36.41,
-          "1y": -37.44
+          "1d": -0.93,
+          "1w": -3.93,
+          "1mo": -17.06,
+          "3mo": -12.53,
+          "ytd": -37.0,
+          "1y": -36.53
         }
       },
       "TEVA": {
         "name": "Teva Pharmaceutical Industries ",
         "sector": "Healthcare",
-        "marketCap": 46346358784,
+        "marketCap": 47104794624,
         "currency": "USD",
         "changes": {
-          "1d": -0.82,
-          "1w": -0.55,
-          "1mo": -5.09,
-          "3mo": 9.24,
-          "ytd": 28.34,
-          "1y": 39.81
+          "1d": 1.64,
+          "1w": 0.62,
+          "1mo": -3.37,
+          "3mo": 9.82,
+          "ytd": 30.44,
+          "1y": 41.85
         }
       },
       "ICL": {
@@ -3486,40 +3486,40 @@
         "marketCap": null,
         "currency": "USD",
         "changes": {
-          "1d": 2.03,
-          "1w": 8.01,
-          "1mo": -0.01,
-          "3mo": -21.98,
-          "ytd": -18.73,
-          "1y": -9.16
+          "1d": -0.22,
+          "1w": 5.78,
+          "1mo": -1.73,
+          "3mo": -22.02,
+          "ytd": -18.91,
+          "1y": -9.36
         }
       },
       "ESLT": {
         "name": "Elbit Systems Ltd.",
         "sector": "Industrials",
-        "marketCap": 34435891200,
+        "marketCap": 34400731136,
         "currency": "USD",
         "changes": {
-          "1d": 2.44,
-          "1w": 7.17,
-          "1mo": 4.42,
-          "3mo": 4.6,
-          "ytd": 24.57,
-          "1y": 53.8
+          "1d": -0.1,
+          "1w": 4.8,
+          "1mo": 12.66,
+          "3mo": 3.72,
+          "ytd": 24.44,
+          "1y": 52.22
         }
       },
       "CEVA": {
         "name": "CEVA, Inc.",
         "sector": "Technology",
-        "marketCap": 762819328,
+        "marketCap": 718602048,
         "currency": "USD",
         "changes": {
-          "1d": 4.09,
-          "1w": 13.84,
-          "1mo": -4.57,
-          "3mo": -0.78,
-          "ytd": 19.27,
-          "1y": 17.64
+          "1d": -5.8,
+          "1w": 1.61,
+          "1mo": 2.57,
+          "3mo": -10.8,
+          "ytd": 12.36,
+          "1y": 9.52
         }
       },
       "SPNS": {
@@ -3539,15 +3539,15 @@
       "KLAR": {
         "name": "Klarna Group plc",
         "sector": "Financials",
-        "marketCap": 5625378816,
+        "marketCap": 5408579072,
         "currency": "USD",
         "changes": {
-          "1d": 0.27,
-          "1w": 8.19,
-          "1mo": 6.48,
-          "3mo": 2.64,
-          "ytd": -48.23,
-          "1y": -54.49
+          "1d": -3.85,
+          "1w": 5.26,
+          "1mo": 5.1,
+          "3mo": -0.28,
+          "ytd": -50.23,
+          "1y": -54.63
         }
       },
       "RADCOM": {
@@ -3567,29 +3567,29 @@
       "GILT": {
         "name": "Gilat Satellite Networks Ltd.",
         "sector": "Technology",
-        "marketCap": 416730432,
+        "marketCap": 405946272,
         "currency": "USD",
         "changes": {
-          "1d": -0.18,
-          "1w": 8.2,
-          "1mo": -23.37,
-          "3mo": -46.54,
-          "ytd": -59.66,
-          "1y": -54.07
+          "1d": -2.59,
+          "1w": -0.75,
+          "1mo": -21.11,
+          "3mo": -46.98,
+          "ytd": -60.7,
+          "1y": -55.56
         }
       },
       "PERI": {
         "name": "Perion Network Ltd",
         "sector": "Comm. Services",
-        "marketCap": 365684128,
+        "marketCap": 366009792,
         "currency": "USD",
         "changes": {
           "1d": 0.09,
-          "1w": -0.62,
-          "1mo": -1.92,
-          "3mo": 20.62,
-          "ytd": 20.11,
-          "1y": 11.19
+          "1w": -0.53,
+          "1mo": -1.49,
+          "3mo": 25.73,
+          "ytd": 20.21,
+          "1y": 12.63
         }
       }
     },
